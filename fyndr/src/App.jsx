@@ -9,25 +9,26 @@ function App() {
 
   return (
     <>
-      <section id="center">
-        <div className="hero">
-          <img src={heroImg} className="base" width="170" height="179" alt="" />
-          <img src={reactLogo} className="framework" alt="React logo" />
-          <img src={viteLogo} className="vite" alt="Vite logo" />
+        <div>
+            <nav class="navbar">
+              <a href="#" class="logo">Fyndr</a>
+              <button class="menu-btn" aria-expanded="false" aria-controls="links">Menu</button>
+              <ul class="nav-links" id="links">
+  {/* links to add later on  */}
+              <li><a href="#">Home</a></li>
+              <li><a href="#">About</a></li>
+              <li><a href="#">Services</a></li>
+              <li><a href="#">Contact</a></li>
+            </ul>
+          </nav>
         </div>
+      <section id="hero">
         <div>
           <h1>Fyndr</h1>
           <p>
-            Edit <code>src/App.jsx</code> and save to test <code>HMR</code>
+            Our platform connects students with experienced tutors for personalized learning. Explore our resources and join our community to enhance your educational journey.
           </p>
         </div>
-        <button
-          type="button"
-          className="counter"
-          onClick={() => setCount((count) => count + 1)}
-        >
-          Count is {count}
-        </button>
       </section>
 
       <div className="ticks"></div>
